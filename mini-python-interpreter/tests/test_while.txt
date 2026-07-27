@@ -1,0 +1,15 @@
+i = 0
+total = 0
+while i < 5:
+	total = total + i
+	i = i + 1
+print(total)
+
+i = 0
+while True:
+	i = i + 1
+	if i == 3:
+		continue
+	if i > 5:
+		break
+	print(i)
